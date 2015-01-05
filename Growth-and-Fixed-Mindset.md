@@ -9,3 +9,13 @@
 * Don't feel the need to push themselves harder than they have to  
 * Being told that they are smart  
 * Don't want to be considered not smart so only push themselves to the point of being told they are smart
+
+**Relating to Me**
+
+* I can see how I have both a fixed and growth mindset
+* I'm very hard on myself, and I've always been told I'm smart
+* I normally do give up if I can't figure something out
+* I try a lot of different things though
+* I do try harder when told to keep trying, rather than you are smart you can do it
+* I don't like to fail at things, and I push myself to always strive for perfection
+* I want to try and always have a growth mindset from here on out- especially right now
