@@ -21,7 +21,7 @@
 * I want to try and always have a growth mindset from here on out- especially right now
 
 
-**Outline**
+## Outline
 
 **I. Intro**
 * Explaining how I have experienced both mindsets in my life
