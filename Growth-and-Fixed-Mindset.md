@@ -49,6 +49,7 @@
 * A solution of how I am going to try to have a growth mindset- now more than ever
 
 ## Rough Draft
+(draft #1)
 
 I've always been my own worst critic. Being a middle child, it comes with the territory. No matter what anybody says, I constantly judge my abilities, my efforts, my worth and my choices amongst countless other things. I have also prevailed in spite of struggle and come out stronger and wiser in the end. My life is made up of a series of many successes and, on the other side, many failures, maybe even more failures than successes. I like to think that both the successes and the failures have show my fixed and growth mindsets.
 
